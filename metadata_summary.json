@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T01:23:55.938Z",
+  "generated_at": "2026-12-19T01:11:09.597Z",
   "repository": "iceinstitut/image",
   "total_images": 3546,
   "total_size_bytes": 392051743,
-  "images_with_dates": 2748,
-  "images_without_dates": 798,
+  "images_with_dates": 2800,
+  "images_without_dates": 746,
   "file_types": {
     "jpg": 196,
     "png": 3294,
